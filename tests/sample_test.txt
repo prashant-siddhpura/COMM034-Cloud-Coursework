@@ -1,0 +1,3 @@
+The cloud is powerful.
+The cloud is scalable.
+Python makes cloud computing easier.
