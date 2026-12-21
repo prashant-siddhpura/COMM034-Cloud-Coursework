@@ -1,0 +1,24 @@
+Total files found: 14
+----------------------------------------------------------------------------------------------------------------------------------
+Filename                                  Sentences      Words     Mean   Median       SD   Time(ms)   Status
+----------------------------------------------------------------------------------------------------------------------------------
+APortraitoftheArtistasaYoungMan.txt            5436      88583    16.30    12.00    15.15    137.830     PASS
+AStudyInScarlet.txt                            2828      46923    16.59    15.00    11.07     58.748     PASS
+ATaleOfTwoCities.txt                           7932     141112    17.79    13.00    16.61    176.991     PASS
+BleakHouse.txt                                20804     364964    17.54    13.00    16.27    695.014     PASS
+Dubliners.txt                                  4785      72116    15.07    13.00    11.15    117.395     PASS
+Emma.txt                                       7614     164886    21.66    15.00    21.26    191.126     PASS
+Great Expectations.txt                        10024     191842    19.14    15.00    16.36    230.347     PASS
+HoundOfTheBaskervilles.txt                     4022      62833    15.62    13.00    11.31     87.840     PASS
+OliverTwist.txt                                9362     164349    17.55    11.00    17.93    218.971     PASS
+PrideAndPrejudice.txt                          6119     126590    20.69    16.00    16.57    149.609     PASS
+SenseAndSensibility.txt                        5204     123678    23.77    18.00    20.45    125.669     PASS
+TheAdventuresOfSherlockHolmes.txt              6955     108690    15.63    12.00    12.52    146.874     PASS
+ThePictureOfDorianGray.txt                     6658      83332    12.52     9.00    12.75    134.921     PASS
+Ulysses.txt                                   23772     271646    11.43     6.00   111.60    489.012     PASS
+----------------------------------------------------------------------------------------------------------------------------------
+Total files: 14
+Passed: 14
+Failed: 0
+Total processing time: 2960.347 ms
+Average timed processing time: 211.453 ms

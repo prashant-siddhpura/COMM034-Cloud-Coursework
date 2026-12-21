@@ -1,0 +1,4 @@
+The cloud is powerful.
+Python is easy to learn.
+Cloud computing supports scalable applications.
+Developers build software.

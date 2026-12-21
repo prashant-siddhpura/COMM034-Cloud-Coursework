@@ -1,4 +1,5 @@
 import re
+import statistics
 from collections import Counter
 from pathlib import Path
 from nltk.tokenize import sent_tokenize
@@ -60,3 +61,44 @@ def sentence_start_frequency(filename):
 
     # Return the top 30 words
     return frequencies.most_common(30)
+
+
+def sentence_length_statistics(filename):
+    """Calculate mean, median and population SD of sentence lengths."""
+
+    # Read the contents of the file
+    text = Path(filename).read_text(encoding="utf-8-sig")
+
+    # Split text into sentences
+    sentences = tokenize_sentences(text)
+
+    # Store sentence lengths
+    sentence_lengths = []
+
+    for sentence in sentences:
+
+        # Extract words from the sentence
+        words = re.findall(r"[^\W\d_]+", sentence)
+
+        # Exclude sentences containing no valid words
+        if words:
+            sentence_lengths.append(len(words))
+
+    # Handle empty files or files without valid sentences
+    if not sentence_lengths:
+        return {
+            "sentence_count": 0,
+            "total_words": 0,
+            "mean": None,
+            "median": None,
+            "standard_deviation": None
+        }
+
+    # Calculate statistical measures
+    return {
+        "sentence_count": len(sentence_lengths),
+        "total_words": sum(sentence_lengths),
+        "mean": statistics.mean(sentence_lengths),
+        "median": statistics.median(sentence_lengths),
+        "standard_deviation": statistics.pstdev(sentence_lengths)
+    }
