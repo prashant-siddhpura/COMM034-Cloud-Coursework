@@ -1,7 +1,7 @@
 import re
 from collections import Counter
 from pathlib import Path
-
+from nltk.tokenize import sent_tokenize
 from analysis.stop_words import STOP_WORDS
 
 
@@ -27,3 +27,36 @@ def word_frequency(filename):
 
     # Return the top 50 words
     return frequencies.most_common(50)
+
+
+def tokenize_sentences(text):
+    """Split English text into individual sentences."""
+
+    return sent_tokenize(text, language="english")
+
+def sentence_start_frequency(filename):
+    """Return the 30 most frequent sentence-start words."""
+
+    # Read the contents of the file
+    text = Path(filename).read_text(encoding="utf-8-sig")
+
+    # Split text into sentences
+    sentences = tokenize_sentences(text)
+
+    # Store the first word of each sentence
+    start_words = []
+
+    for sentence in sentences:
+
+        # Find the first word
+        match = re.search(r"[^\W\d_]+", sentence)
+
+        if match:
+            first_word = match.group().lower()
+            start_words.append(first_word)
+
+    # Count sentence-start frequencies
+    frequencies = Counter(start_words)
+
+    # Return the top 30 words
+    return frequencies.most_common(30)

@@ -1,0 +1,23 @@
+Total files found: 14
+----------------------------------------------------------------------------------------------------
+Filename                                  Size (KB)  Results    Time (ms)     Status
+----------------------------------------------------------------------------------------------------
+APortraitoftheArtistasaYoungMan.txt          483.80       30      169.880       PASS
+AStudyInScarlet.txt                          261.02       30       69.762       PASS
+ATaleOfTwoCities.txt                         785.73       30      172.277       PASS
+BleakHouse.txt                              1994.02       30      428.546       PASS
+Dubliners.txt                                395.23       30       88.471       PASS
+Emma.txt                                     910.27       30      162.557       PASS
+Great Expectations.txt                      1031.70       30      191.463       PASS
+HoundOfTheBaskervilles.txt                   377.59       30       76.581       PASS
+OliverTwist.txt                              927.35       30      189.607       PASS
+PrideAndPrejudice.txt                        720.11       30      131.040       PASS
+SenseAndSensibility.txt                      694.67       30      107.429       PASS
+TheAdventuresOfSherlockHolmes.txt            592.05       30      127.337       PASS
+ThePictureOfDorianGray.txt                   453.80       30      115.932       PASS
+Ulysses.txt                                 1548.20       30      438.884       PASS
+----------------------------------------------------------------------------------------------------
+Total files: 14
+Passed: 14
+Failed: 0
+Total processing time: 2469.767 ms
