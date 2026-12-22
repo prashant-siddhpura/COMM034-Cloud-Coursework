@@ -1,0 +1,433 @@
+{
+    "summary": {
+        "timestamp": "2026-12-21T18:07:33.432655+00:00",
+        "total_books": 14,
+        "repetitions": 5,
+        "total_executions": 140,
+        "original_total_mean_ms": 2571.629819937516,
+        "corrected_total_mean_ms": 2671.2742600007914,
+        "overall_overhead_percentage": 3.8747583066094835
+    },
+    "books": [
+        {
+            "filename": "APortraitoftheArtistasaYoungMan.txt",
+            "file_size_bytes": 495410,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    114.56399998860434,
+                    218.07399997487664,
+                    201.2010000180453,
+                    119.37779997242615,
+                    112.8997000050731
+                ],
+                "mean_ms": 153.2232999918051,
+                "median_ms": 119.37779997242615,
+                "standard_deviation_ms": 51.89779632193326
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    134.59899998269975,
+                    254.8963999724947,
+                    344.05499999411404,
+                    246.61550001474097,
+                    111.20899999514222
+                ],
+                "mean_ms": 218.27497999183834,
+                "median_ms": 246.61550001474097,
+                "standard_deviation_ms": 95.43285677831788
+            },
+            "overhead_percentage": 42.45547511606421
+        },
+        {
+            "filename": "AStudyInScarlet.txt",
+            "file_size_bytes": 267289,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    58.008299965877086,
+                    54.952099977526814,
+                    55.09320000419393,
+                    51.70770001132041,
+                    60.26910000946373
+                ],
+                "mean_ms": 56.006079993676394,
+                "median_ms": 55.09320000419393,
+                "standard_deviation_ms": 3.2635302470806655
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    58.4359000204131,
+                    57.01370001770556,
+                    56.02230003569275,
+                    53.80310001783073,
+                    54.28129999199882
+                ],
+                "mean_ms": 55.91126001672819,
+                "median_ms": 56.02230003569275,
+                "standard_deviation_ms": 1.9171997322227465
+            },
+            "overhead_percentage": -0.1693030059574027
+        },
+        {
+            "filename": "ATaleOfTwoCities.txt",
+            "file_size_bytes": 804591,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    188.02110000979155,
+                    158.4090999676846,
+                    166.55859997263178,
+                    159.42320000613108,
+                    158.43690000474453
+                ],
+                "mean_ms": 166.1697799921967,
+                "median_ms": 159.42320000613108,
+                "standard_deviation_ms": 12.680430753134017
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    161.69039998203516,
+                    161.31789999781176,
+                    164.69169995980337,
+                    168.19220001343638,
+                    162.44560002814978
+                ],
+                "mean_ms": 163.6675599962473,
+                "median_ms": 162.44560002814978,
+                "standard_deviation_ms": 2.8480028065199354
+            },
+            "overhead_percentage": -1.505821332896343
+        },
+        {
+            "filename": "BleakHouse.txt",
+            "file_size_bytes": 2041881,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    481.59030004171655,
+                    446.73820002935827,
+                    450.6235999870114,
+                    435.3877999819815,
+                    427.13239998556674
+                ],
+                "mean_ms": 448.2944600051269,
+                "median_ms": 446.73820002935827,
+                "standard_deviation_ms": 20.801889692610168
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    474.8490000492893,
+                    456.10780001152307,
+                    463.4010000154376,
+                    466.07859997311607,
+                    536.4719999488443
+                ],
+                "mean_ms": 479.3816799996421,
+                "median_ms": 466.07859997311607,
+                "standard_deviation_ms": 32.610877710074305
+            },
+            "overhead_percentage": 6.934553684682977
+        },
+        {
+            "filename": "Dubliners.txt",
+            "file_size_bytes": 404711,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    94.08139996230602,
+                    114.7421000059694,
+                    91.0930999671109,
+                    88.76529999542981,
+                    91.72309999121353
+                ],
+                "mean_ms": 96.08099998440593,
+                "median_ms": 91.72309999121353,
+                "standard_deviation_ms": 10.602180902119638
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    89.55640002386644,
+                    87.68590004183352,
+                    88.35869998438284,
+                    97.397799952887,
+                    91.2944000447169
+                ],
+                "mean_ms": 90.85864000953734,
+                "median_ms": 89.55640002386644,
+                "standard_deviation_ms": 3.9039181467239827
+            },
+            "overhead_percentage": -5.435372212733205
+        },
+        {
+            "filename": "Emma.txt",
+            "file_size_bytes": 932119,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    180.73069996898994,
+                    186.3395000109449,
+                    181.23649997869506,
+                    168.84949995437637,
+                    180.76349998591468
+                ],
+                "mean_ms": 179.5839399797842,
+                "median_ms": 180.76349998591468,
+                "standard_deviation_ms": 6.447929295994948
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    175.6370000075549,
+                    174.17569999815896,
+                    169.62279996369034,
+                    166.72929999185726,
+                    177.01829998986796
+                ],
+                "mean_ms": 172.63661999022588,
+                "median_ms": 174.17569999815896,
+                "standard_deviation_ms": 4.317108634663437
+            },
+            "overhead_percentage": -3.8685641880562205
+        },
+        {
+            "filename": "Great Expectations.txt",
+            "file_size_bytes": 1056457,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    197.07349996315315,
+                    197.0889000222087,
+                    201.10920001752675,
+                    191.21419999282807,
+                    196.0566999623552
+                ],
+                "mean_ms": 196.50849999161437,
+                "median_ms": 197.07349996315315,
+                "standard_deviation_ms": 3.5375226372197974
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    193.44270002329722,
+                    195.56369999190792,
+                    195.04459999734536,
+                    192.6365999970585,
+                    206.3651999924332
+                ],
+                "mean_ms": 196.61056000040844,
+                "median_ms": 195.04459999734536,
+                "standard_deviation_ms": 5.579624604877279
+            },
+            "overhead_percentage": 0.05193668915004924
+        },
+        {
+            "filename": "HoundOfTheBaskervilles.txt",
+            "file_size_bytes": 386655,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    102.83779999008402,
+                    73.12509999610484,
+                    72.29460001690313,
+                    75.20439999643713,
+                    76.33090001763776
+                ],
+                "mean_ms": 79.95856000343338,
+                "median_ms": 75.20439999643713,
+                "standard_deviation_ms": 12.890442535637733
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    79.64979996904731,
+                    74.34739999007434,
+                    73.83539999136701,
+                    74.44739999482408,
+                    75.23640000727028
+                ],
+                "mean_ms": 75.5032799905166,
+                "median_ms": 74.44739999482408,
+                "standard_deviation_ms": 2.3715826830463413
+            },
+            "overhead_percentage": -5.571986304812726
+        },
+        {
+            "filename": "OliverTwist.txt",
+            "file_size_bytes": 949611,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    204.06189997447655,
+                    190.3057000017725,
+                    202.61109998682514,
+                    270.2648999984376,
+                    188.7482000165619
+                ],
+                "mean_ms": 211.19835999561474,
+                "median_ms": 202.61109998682514,
+                "standard_deviation_ms": 33.74181074238717
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    201.640099985525,
+                    199.83090000459924,
+                    199.01630003005266,
+                    195.69140003295615,
+                    199.5805000187829
+                ],
+                "mean_ms": 199.1518400143832,
+                "median_ms": 199.5805000187829,
+                "standard_deviation_ms": 2.169638535913412
+            },
+            "overhead_percentage": -5.703888979763702
+        },
+        {
+            "filename": "PrideAndPrejudice.txt",
+            "file_size_bytes": 737396,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    136.0069999936968,
+                    127.51980003667995,
+                    128.33340000361204,
+                    131.91659998847172,
+                    127.99200002336875
+                ],
+                "mean_ms": 130.35376000916585,
+                "median_ms": 128.33340000361204,
+                "standard_deviation_ms": 3.608763120233245
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    177.02239996287972,
+                    129.0756999514997,
+                    171.99569998774678,
+                    138.96110001951456,
+                    132.2160999989137
+                ],
+                "mean_ms": 149.8541999841109,
+                "median_ms": 138.96110001951456,
+                "standard_deviation_ms": 22.857522689637143
+            },
+            "overhead_percentage": 14.95962983620408
+        },
+        {
+            "filename": "SenseAndSensibility.txt",
+            "file_size_bytes": 711347,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    112.37119999714196,
+                    119.19050000142306,
+                    117.69629997434095,
+                    119.0667999908328,
+                    116.13070004386827
+                ],
+                "mean_ms": 116.89110000152141,
+                "median_ms": 117.69629997434095,
+                "standard_deviation_ms": 2.8141145119048625
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    124.7270000167191,
+                    109.34270004509017,
+                    128.11280001187697,
+                    131.06689997948706,
+                    119.1802000394091
+                ],
+                "mean_ms": 122.48592001851648,
+                "median_ms": 124.7270000167191,
+                "standard_deviation_ms": 8.573060290216457
+            },
+            "overhead_percentage": 4.786352439939613
+        },
+        {
+            "filename": "TheAdventuresOfSherlockHolmes.txt",
+            "file_size_bytes": 606256,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    153.64610002143309,
+                    150.13129997532815,
+                    143.7967999954708,
+                    151.84969996334985,
+                    153.20719999726862
+                ],
+                "mean_ms": 150.5262199905701,
+                "median_ms": 151.84969996334985,
+                "standard_deviation_ms": 4.003559657683552
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    150.0563999870792,
+                    144.07929999288172,
+                    147.6115999976173,
+                    140.8542999997735,
+                    144.05190001707524
+                ],
+                "mean_ms": 145.3306999988854,
+                "median_ms": 144.07929999288172,
+                "standard_deviation_ms": 3.5628020399393088
+            },
+            "overhead_percentage": -3.451571421915853
+        },
+        {
+            "filename": "ThePictureOfDorianGray.txt",
+            "file_size_bytes": 464695,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    134.32769995415583,
+                    134.04360000276938,
+                    128.76330001745373,
+                    129.61319996975362,
+                    120.22799998521805
+                ],
+                "mean_ms": 129.39515998587012,
+                "median_ms": 129.61319996975362,
+                "standard_deviation_ms": 5.710112872379599
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    131.39570003841072,
+                    129.76999999955297,
+                    136.29840000066906,
+                    136.7842999752611,
+                    120.59039995074272
+                ],
+                "mean_ms": 130.9677599929273,
+                "median_ms": 131.39570003841072,
+                "standard_deviation_ms": 6.5489545613710405
+            },
+            "overhead_percentage": 1.2153468547269597
+        },
+        {
+            "filename": "Ulysses.txt",
+            "file_size_bytes": 1585354,
+            "repetitions": 5,
+            "original": {
+                "execution_times_ms": [
+                    464.42100004060194,
+                    464.6769000100903,
+                    456.7326999967918,
+                    456.38340001460165,
+                    444.98400000156835
+                ],
+                "mean_ms": 457.4396000127308,
+                "median_ms": 456.7326999967918,
+                "standard_deviation_ms": 8.029254250981095
+            },
+            "corrected": {
+                "execution_times_ms": [
+                    499.9604999902658,
+                    465.68620001198724,
+                    489.45290001574904,
+                    450.2778999740258,
+                    447.81879999209195
+                ],
+                "mean_ms": 470.63925999682397,
+                "median_ms": 465.68620001198724,
+                "standard_deviation_ms": 23.31083088144694
+            },
+            "overhead_percentage": 2.885552537149343
+        }
+    ]
+}

@@ -2,7 +2,9 @@ import re
 import statistics
 from collections import Counter
 from pathlib import Path
-from nltk.tokenize import sent_tokenize
+from analysis.sentence_tokenizer import (
+    corrected_sentence_tokenize
+)
 from analysis.stop_words import STOP_WORDS
 
 
@@ -31,9 +33,9 @@ def word_frequency(filename):
 
 
 def tokenize_sentences(text):
-    """Split English text into individual sentences."""
+    """Split English text using NLTK with dialogue corrections."""
+    return corrected_sentence_tokenize(text)
 
-    return sent_tokenize(text, language="english")
 
 def sentence_start_frequency(filename):
     """Return the 30 most frequent sentence-start words."""

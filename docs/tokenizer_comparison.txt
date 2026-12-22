@@ -1,0 +1,174 @@
+======================================================================
+BOOK: APortraitoftheArtistasaYoungMan.txt
+Removed boundaries: 0
+Percentage change: 0.0000%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 5436, 'total_words': 88583, 'mean': 16.295621780721117, 'median': 12.0, 'sd': 15.14650028545938}
+
+CORRECTED STATISTICS
+{'sentence_count': 5436, 'total_words': 88583, 'mean': 16.295621780721117, 'median': 12.0, 'sd': 15.14650028545938}
+
+======================================================================
+BOOK: AStudyInScarlet.txt
+Removed boundaries: 25
+Percentage change: 0.8803%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 2828, 'total_words': 46923, 'mean': 16.592291371994342, 'median': 15.0, 'sd': 11.0704461480977}
+
+CORRECTED STATISTICS
+{'sentence_count': 2803, 'total_words': 46923, 'mean': 16.74027827327863, 'median': 15, 'sd': 11.038946436007116}
+
+======================================================================
+BOOK: ATaleOfTwoCities.txt
+Removed boundaries: 25
+Percentage change: 0.3152%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 7932, 'total_words': 141112, 'mean': 17.79021684316692, 'median': 13.0, 'sd': 16.610989657795088}
+
+CORRECTED STATISTICS
+{'sentence_count': 7907, 'total_words': 141112, 'mean': 17.84646515745542, 'median': 13, 'sd': 16.61275902204893}
+
+======================================================================
+BOOK: BleakHouse.txt
+Removed boundaries: 69
+Percentage change: 0.3317%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 20804, 'total_words': 364964, 'mean': 17.542972505287445, 'median': 13.0, 'sd': 16.273511502701133}
+
+CORRECTED STATISTICS
+{'sentence_count': 20735, 'total_words': 364964, 'mean': 17.601350373764166, 'median': 13, 'sd': 16.276527029832227}
+
+======================================================================
+BOOK: Dubliners.txt
+Removed boundaries: 39
+Percentage change: 0.8150%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 4785, 'total_words': 72116, 'mean': 15.071264367816092, 'median': 13, 'sd': 11.151757374950119}
+
+CORRECTED STATISTICS
+{'sentence_count': 4746, 'total_words': 72116, 'mean': 15.19511167298778, 'median': 13.0, 'sd': 11.126417262630051}
+
+======================================================================
+BOOK: Emma.txt
+Removed boundaries: 38
+Percentage change: 0.4991%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 7614, 'total_words': 164886, 'mean': 21.65563435776202, 'median': 15.0, 'sd': 21.260616171957523}
+
+CORRECTED STATISTICS
+{'sentence_count': 7576, 'total_words': 164886, 'mean': 21.764255543822596, 'median': 15.0, 'sd': 21.272068981261967}
+
+======================================================================
+BOOK: Great Expectations.txt
+Removed boundaries: 85
+Percentage change: 0.8480%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 10024, 'total_words': 191842, 'mean': 19.13826815642458, 'median': 15.0, 'sd': 16.357001938122725}
+
+CORRECTED STATISTICS
+{'sentence_count': 9939, 'total_words': 191842, 'mean': 19.301941845256064, 'median': 15, 'sd': 16.345176428732906}
+
+======================================================================
+BOOK: HoundOfTheBaskervilles.txt
+Removed boundaries: 26
+Percentage change: 0.6464%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 4022, 'total_words': 62833, 'mean': 15.622327200397812, 'median': 13.0, 'sd': 11.31060189910734}
+
+CORRECTED STATISTICS
+{'sentence_count': 3996, 'total_words': 62833, 'mean': 15.723973973973974, 'median': 13.0, 'sd': 11.286275552154594}
+
+======================================================================
+BOOK: OliverTwist.txt
+Removed boundaries: 30
+Percentage change: 0.3204%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 9362, 'total_words': 164349, 'mean': 17.554902798547317, 'median': 11.0, 'sd': 17.927094516157254}
+
+CORRECTED STATISTICS
+{'sentence_count': 9332, 'total_words': 164349, 'mean': 17.611337333904842, 'median': 12.0, 'sd': 17.936818557857595}
+
+======================================================================
+BOOK: PrideAndPrejudice.txt
+Removed boundaries: 19
+Percentage change: 0.3105%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 6119, 'total_words': 126590, 'mean': 20.68802091845073, 'median': 16, 'sd': 16.57407679363335}
+
+CORRECTED STATISTICS
+{'sentence_count': 6100, 'total_words': 126590, 'mean': 20.75245901639344, 'median': 16.0, 'sd': 16.56844825443215}
+
+======================================================================
+BOOK: SenseAndSensibility.txt
+Removed boundaries: 24
+Percentage change: 0.4612%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 5204, 'total_words': 123678, 'mean': 23.76594926979247, 'median': 18.0, 'sd': 20.452551555838618}
+
+CORRECTED STATISTICS
+{'sentence_count': 5180, 'total_words': 123678, 'mean': 23.876061776061775, 'median': 18.0, 'sd': 20.450799946878025}
+
+======================================================================
+BOOK: TheAdventuresOfSherlockHolmes.txt
+Removed boundaries: 71
+Percentage change: 1.0207%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 6955, 'total_words': 108690, 'mean': 15.627606038820993, 'median': 12, 'sd': 12.524549578654455}
+
+CORRECTED STATISTICS
+{'sentence_count': 6884, 'total_words': 108690, 'mean': 15.788785589773388, 'median': 13.0, 'sd': 12.507167580403701}
+
+======================================================================
+BOOK: ThePictureOfDorianGray.txt
+Removed boundaries: 57
+Percentage change: 0.8560%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 6658, 'total_words': 83332, 'mean': 12.516070892159808, 'median': 9.0, 'sd': 12.753955443527037}
+
+CORRECTED STATISTICS
+{'sentence_count': 6601, 'total_words': 83332, 'mean': 12.624147856385395, 'median': 9, 'sd': 12.768791670549879}
+
+======================================================================
+BOOK: Ulysses.txt
+Removed boundaries: 0
+Percentage change: 0.0000%
+Word count preserved: True
+
+ORIGINAL STATISTICS
+{'sentence_count': 23772, 'total_words': 271646, 'mean': 11.427141174490998, 'median': 6.0, 'sd': 111.59955191172116}
+
+CORRECTED STATISTICS
+{'sentence_count': 23772, 'total_words': 271646, 'mean': 11.427141174490998, 'median': 6.0, 'sd': 111.59955191172116}
+
+======================================================================
+BENCHMARK SUMMARY
+Total removed boundaries: 508
+Original time: 3148.001 ms
+Corrected time: 2760.440 ms
+Measured overhead: -12.31%

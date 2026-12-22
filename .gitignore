@@ -5,6 +5,15 @@ __pycache__/
 venv/
 .pytest_cache/
 results/
+# Coursework input dataset
+sample_texts/
+
+# Downloaded pretrained tokenizer data
+nltk_data/
+
+# Generated diagnostic extracts
+docs/dialogue_corrections.txt
+docs/ulysses_longest_sentences.txt
 
 # Environment variables and credentials
 .env

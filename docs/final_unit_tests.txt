@@ -1,0 +1,36 @@
+test_abbreviation (test_sentence_tokenizer.TestSentenceTokenizer.test_abbreviation) ... ok
+test_curly_quotes (test_sentence_tokenizer.TestSentenceTokenizer.test_curly_quotes) ... ok
+test_decimal_number (test_sentence_tokenizer.TestSentenceTokenizer.test_decimal_number) ... ok
+test_empty_text (test_sentence_tokenizer.TestSentenceTokenizer.test_empty_text) ... ok
+test_exclamation_attribution (test_sentence_tokenizer.TestSentenceTokenizer.test_exclamation_attribution) ... ok
+test_independent_sentences (test_sentence_tokenizer.TestSentenceTokenizer.test_independent_sentences) ... ok
+test_inverted_attribution (test_sentence_tokenizer.TestSentenceTokenizer.test_inverted_attribution) ... ok
+test_long_sentence_preservation (test_sentence_tokenizer.TestSentenceTokenizer.test_long_sentence_preservation) ... ok
+test_lowercase_independent_sentence (test_sentence_tokenizer.TestSentenceTokenizer.test_lowercase_independent_sentence) ... ok
+test_mixed_dialogue (test_sentence_tokenizer.TestSentenceTokenizer.test_mixed_dialogue) ... ok
+test_normal_sentences (test_sentence_tokenizer.TestSentenceTokenizer.test_normal_sentences) ... ok
+test_question_attribution (test_sentence_tokenizer.TestSentenceTokenizer.test_question_attribution) ... ok
+test_unquoted_question (test_sentence_tokenizer.TestSentenceTokenizer.test_unquoted_question) ... ok
+test_uppercase_speech_verb (test_sentence_tokenizer.TestSentenceTokenizer.test_uppercase_speech_verb) ... ok
+test_whitespace_only (test_sentence_tokenizer.TestSentenceTokenizer.test_whitespace_only) ... ok
+test_all_stopwords (test_text_analysis.TestTextAnalysis.test_all_stopwords) ... ok
+test_dialogue_statistics (test_text_analysis.TestTextAnalysis.test_dialogue_statistics) ... ok
+test_empty_file (test_text_analysis.TestTextAnalysis.test_empty_file) ... ok
+test_missing_file (test_text_analysis.TestTextAnalysis.test_missing_file) ... ok
+test_punctuation_only_file (test_text_analysis.TestTextAnalysis.test_punctuation_only_file) ... ok
+test_sentence_length_statistics (test_text_analysis.TestTextAnalysis.test_sentence_length_statistics) ... ok
+test_sentence_start_abbreviation (test_text_analysis.TestTextAnalysis.test_sentence_start_abbreviation) ... ok
+test_sentence_start_dialogue (test_text_analysis.TestTextAnalysis.test_sentence_start_dialogue) ... ok
+test_sentence_start_frequency (test_text_analysis.TestTextAnalysis.test_sentence_start_frequency) ... ok
+test_sentence_start_limit (test_text_analysis.TestTextAnalysis.test_sentence_start_limit) ... ok
+test_single_word_sentence (test_text_analysis.TestTextAnalysis.test_single_word_sentence) ... ok
+test_stopword_removal (test_text_analysis.TestTextAnalysis.test_stopword_removal) ... ok
+test_unicode_words (test_text_analysis.TestTextAnalysis.test_unicode_words) ... ok
+test_whitespace_only_file (test_text_analysis.TestTextAnalysis.test_whitespace_only_file) ... ok
+test_word_frequency (test_text_analysis.TestTextAnalysis.test_word_frequency) ... ok
+test_word_frequency_limit (test_text_analysis.TestTextAnalysis.test_word_frequency_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.096s
+
+OK
