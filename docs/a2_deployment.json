@@ -1,0 +1,52 @@
+{
+  "buildConfig": {
+    "automaticUpdatePolicy": {},
+    "build": "projects/355876249445/locations/europe-west2/builds/5b341779-8e4c-402d-8354-db63d4c84574",
+    "dockerRegistry": "ARTIFACT_REGISTRY",
+    "dockerRepository": "projects/comm034-prashant-2026/locations/europe-west2/repositories/gcf-artifacts",
+    "entryPoint": "analyze_text",
+    "runtime": "python313",
+    "serviceAccount": "projects/comm034-prashant-2026/serviceAccounts/355876249445-compute@developer.gserviceaccount.com",
+    "source": {
+      "storageSource": {
+        "bucket": "gcf-v2-sources-355876249445-europe-west2",
+        "generation": "1798036717546865",
+        "object": "text-analysis-api/function-source.zip"
+      }
+    },
+    "sourceProvenance": {
+      "resolvedStorageSource": {
+        "bucket": "gcf-v2-sources-355876249445-europe-west2",
+        "generation": "1798036717546865",
+        "object": "text-analysis-api/function-source.zip"
+      }
+    }
+  },
+  "createTime": "2026-12-23T14:38:37.977760465Z",
+  "environment": "GEN_2",
+  "labels": {
+    "deployment-tool": "cli-gcloud"
+  },
+  "name": "projects/comm034-prashant-2026/locations/europe-west2/functions/text-analysis-api",
+  "satisfiesPzi": true,
+  "satisfiesPzs": true,
+  "serviceConfig": {
+    "allTrafficOnLatestRevision": true,
+    "availableCpu": "1",
+    "availableMemory": "512Mi",
+    "environmentVariables": {
+      "LOG_EXECUTION_ID": "true"
+    },
+    "ingressSettings": "ALLOW_ALL",
+    "maxInstanceCount": 5,
+    "maxInstanceRequestConcurrency": 1,
+    "revision": "text-analysis-api-00001-pan",
+    "service": "projects/comm034-prashant-2026/locations/europe-west2/services/text-analysis-api",
+    "serviceAccountEmail": "355876249445-compute@developer.gserviceaccount.com",
+    "timeoutSeconds": 60,
+    "uri": "https://text-analysis-api-vtkqffenwq-nw.a.run.app"
+  },
+  "state": "ACTIVE",
+  "updateTime": "2026-12-23T14:39:40.526948063Z",
+  "url": "https://europe-west2-comm034-prashant-2026.cloudfunctions.net/text-analysis-api"
+}

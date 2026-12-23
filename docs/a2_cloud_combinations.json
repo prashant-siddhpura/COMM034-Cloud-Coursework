@@ -1,0 +1,1903 @@
+{
+    "timestamp": "2026-12-23T14:56:33.321789+00:00",
+    "base_url": "https://text-analysis-api-vtkqffenwq-nw.a.run.app",
+    "filename": "PrideAndPrejudice.txt",
+    "total_tests": 7,
+    "passed": 7,
+    "failed": 0,
+    "tests": [
+        {
+            "test_number": 1,
+            "requested_analyses": [
+                "word_frequency"
+            ],
+            "http_status": 200,
+            "client_response_time_ms": 968.417,
+            "checks": {
+                "http_status": true,
+                "response_status": true,
+                "correct_filename": true,
+                "correct_file_size": true,
+                "correct_analyses": true,
+                "correct_requested_analyses": true
+            },
+            "passed": true,
+            "response": {
+                "analyses": {
+                    "word_frequency": {
+                        "execution_time_ms": 67.964,
+                        "results": [
+                            {
+                                "count": 783,
+                                "rank": 1,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 634,
+                                "rank": 2,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 525,
+                                "rank": 3,
+                                "word": "could"
+                            },
+                            {
+                                "count": 470,
+                                "rank": 4,
+                                "word": "would"
+                            },
+                            {
+                                "count": 419,
+                                "rank": 5,
+                                "word": "darcy"
+                            },
+                            {
+                                "count": 403,
+                                "rank": 6,
+                                "word": "said"
+                            },
+                            {
+                                "count": 343,
+                                "rank": 7,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 330,
+                                "rank": 8,
+                                "word": "much"
+                            },
+                            {
+                                "count": 327,
+                                "rank": 9,
+                                "word": "bennet"
+                            },
+                            {
+                                "count": 319,
+                                "rank": 10,
+                                "word": "must"
+                            },
+                            {
+                                "count": 308,
+                                "rank": 11,
+                                "word": "bingley"
+                            },
+                            {
+                                "count": 295,
+                                "rank": 12,
+                                "word": "jane"
+                            },
+                            {
+                                "count": 284,
+                                "rank": 13,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 273,
+                                "rank": 14,
+                                "word": "one"
+                            },
+                            {
+                                "count": 240,
+                                "rank": 15,
+                                "word": "know"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 16,
+                                "word": "well"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 17,
+                                "word": "though"
+                            },
+                            {
+                                "count": 224,
+                                "rank": 18,
+                                "word": "never"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 19,
+                                "word": "soon"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 20,
+                                "word": "sister"
+                            },
+                            {
+                                "count": 211,
+                                "rank": 21,
+                                "word": "think"
+                            },
+                            {
+                                "count": 208,
+                                "rank": 22,
+                                "word": "may"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 23,
+                                "word": "good"
+                            },
+                            {
+                                "count": 199,
+                                "rank": 24,
+                                "word": "might"
+                            },
+                            {
+                                "count": 197,
+                                "rank": 25,
+                                "word": "time"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 26,
+                                "word": "wickham"
+                            },
+                            {
+                                "count": 191,
+                                "rank": 27,
+                                "word": "lady"
+                            },
+                            {
+                                "count": 189,
+                                "rank": 28,
+                                "word": "little"
+                            },
+                            {
+                                "count": 182,
+                                "rank": 29,
+                                "word": "every"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 30,
+                                "word": "without"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 31,
+                                "word": "collins"
+                            },
+                            {
+                                "count": 177,
+                                "rank": 32,
+                                "word": "nothing"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 33,
+                                "word": "lydia"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 34,
+                                "word": "make"
+                            },
+                            {
+                                "count": 165,
+                                "rank": 35,
+                                "word": "shall"
+                            },
+                            {
+                                "count": 160,
+                                "rank": 36,
+                                "word": "dear"
+                            },
+                            {
+                                "count": 159,
+                                "rank": 37,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 158,
+                                "rank": 38,
+                                "word": "say"
+                            },
+                            {
+                                "count": 153,
+                                "rank": 39,
+                                "word": "see"
+                            },
+                            {
+                                "count": 152,
+                                "rank": 40,
+                                "word": "family"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 41,
+                                "word": "room"
+                            },
+                            {
+                                "count": 150,
+                                "rank": 42,
+                                "word": "man"
+                            },
+                            {
+                                "count": 147,
+                                "rank": 43,
+                                "word": "first"
+                            },
+                            {
+                                "count": 145,
+                                "rank": 44,
+                                "word": "day"
+                            },
+                            {
+                                "count": 142,
+                                "rank": 45,
+                                "word": "great"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 46,
+                                "word": "mother"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 47,
+                                "word": "two"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 48,
+                                "word": "however"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 49,
+                                "word": "father"
+                            },
+                            {
+                                "count": 133,
+                                "rank": 50,
+                                "word": "ever"
+                            }
+                        ]
+                    }
+                },
+                "analyses_requested": [
+                    "word_frequency"
+                ],
+                "file_size_bytes": 737396,
+                "filename": "PrideAndPrejudice.txt",
+                "status": "success",
+                "timestamp": "2026-12-23T14:56:26.545277+00:00",
+                "total_execution_time_ms": 75.429
+            }
+        },
+        {
+            "test_number": 2,
+            "requested_analyses": [
+                "sentence_start_frequency"
+            ],
+            "http_status": 200,
+            "client_response_time_ms": 947.544,
+            "checks": {
+                "http_status": true,
+                "response_status": true,
+                "correct_filename": true,
+                "correct_file_size": true,
+                "correct_analyses": true,
+                "correct_requested_analyses": true
+            },
+            "passed": true,
+            "response": {
+                "analyses": {
+                    "sentence_start_frequency": {
+                        "execution_time_ms": 430.218,
+                        "results": [
+                            {
+                                "count": 603,
+                                "rank": 1,
+                                "word": "i"
+                            },
+                            {
+                                "count": 321,
+                                "rank": 2,
+                                "word": "she"
+                            },
+                            {
+                                "count": 302,
+                                "rank": 3,
+                                "word": "but"
+                            },
+                            {
+                                "count": 270,
+                                "rank": 4,
+                                "word": "the"
+                            },
+                            {
+                                "count": 246,
+                                "rank": 5,
+                                "word": "it"
+                            },
+                            {
+                                "count": 236,
+                                "rank": 6,
+                                "word": "he"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 7,
+                                "word": "you"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 8,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 164,
+                                "rank": 9,
+                                "word": "and"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 10,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 139,
+                                "rank": 11,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 123,
+                                "rank": 12,
+                                "word": "they"
+                            },
+                            {
+                                "count": 111,
+                                "rank": 13,
+                                "word": "my"
+                            },
+                            {
+                                "count": 99,
+                                "rank": 14,
+                                "word": "if"
+                            },
+                            {
+                                "count": 90,
+                                "rank": 15,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 87,
+                                "rank": 16,
+                                "word": "her"
+                            },
+                            {
+                                "count": 82,
+                                "rank": 17,
+                                "word": "in"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 18,
+                                "word": "oh"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 19,
+                                "word": "his"
+                            },
+                            {
+                                "count": 77,
+                                "rank": 20,
+                                "word": "what"
+                            },
+                            {
+                                "count": 75,
+                                "rank": 21,
+                                "word": "when"
+                            },
+                            {
+                                "count": 74,
+                                "rank": 22,
+                                "word": "how"
+                            },
+                            {
+                                "count": 65,
+                                "rank": 23,
+                                "word": "there"
+                            },
+                            {
+                                "count": 62,
+                                "rank": 24,
+                                "word": "this"
+                            },
+                            {
+                                "count": 60,
+                                "rank": 25,
+                                "word": "we"
+                            },
+                            {
+                                "count": 56,
+                                "rank": 26,
+                                "word": "yes"
+                            },
+                            {
+                                "count": 55,
+                                "rank": 27,
+                                "word": "as"
+                            },
+                            {
+                                "count": 53,
+                                "rank": 28,
+                                "word": "to"
+                            },
+                            {
+                                "count": 52,
+                                "rank": 29,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 50,
+                                "rank": 30,
+                                "word": "no"
+                            }
+                        ]
+                    }
+                },
+                "analyses_requested": [
+                    "sentence_start_frequency"
+                ],
+                "file_size_bytes": 737396,
+                "filename": "PrideAndPrejudice.txt",
+                "status": "success",
+                "timestamp": "2026-12-23T14:56:27.497529+00:00",
+                "total_execution_time_ms": 437.767
+            }
+        },
+        {
+            "test_number": 3,
+            "requested_analyses": [
+                "sentence_length_statistics"
+            ],
+            "http_status": 200,
+            "client_response_time_ms": 1020.978,
+            "checks": {
+                "http_status": true,
+                "response_status": true,
+                "correct_filename": true,
+                "correct_file_size": true,
+                "correct_analyses": true,
+                "correct_requested_analyses": true
+            },
+            "passed": true,
+            "response": {
+                "analyses": {
+                    "sentence_length_statistics": {
+                        "execution_time_ms": 532.514,
+                        "results": {
+                            "mean": 20.75245901639344,
+                            "median": 16.0,
+                            "sentence_count": 6100,
+                            "standard_deviation": 16.56844825443215,
+                            "total_words": 126590
+                        }
+                    }
+                },
+                "analyses_requested": [
+                    "sentence_length_statistics"
+                ],
+                "file_size_bytes": 737396,
+                "filename": "PrideAndPrejudice.txt",
+                "status": "success",
+                "timestamp": "2026-12-23T14:56:28.492384+00:00",
+                "total_execution_time_ms": 544.053
+            }
+        },
+        {
+            "test_number": 4,
+            "requested_analyses": [
+                "word_frequency",
+                "sentence_start_frequency"
+            ],
+            "http_status": 200,
+            "client_response_time_ms": 1023.993,
+            "checks": {
+                "http_status": true,
+                "response_status": true,
+                "correct_filename": true,
+                "correct_file_size": true,
+                "correct_analyses": true,
+                "correct_requested_analyses": true
+            },
+            "passed": true,
+            "response": {
+                "analyses": {
+                    "sentence_start_frequency": {
+                        "execution_time_ms": 457.484,
+                        "results": [
+                            {
+                                "count": 603,
+                                "rank": 1,
+                                "word": "i"
+                            },
+                            {
+                                "count": 321,
+                                "rank": 2,
+                                "word": "she"
+                            },
+                            {
+                                "count": 302,
+                                "rank": 3,
+                                "word": "but"
+                            },
+                            {
+                                "count": 270,
+                                "rank": 4,
+                                "word": "the"
+                            },
+                            {
+                                "count": 246,
+                                "rank": 5,
+                                "word": "it"
+                            },
+                            {
+                                "count": 236,
+                                "rank": 6,
+                                "word": "he"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 7,
+                                "word": "you"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 8,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 164,
+                                "rank": 9,
+                                "word": "and"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 10,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 139,
+                                "rank": 11,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 123,
+                                "rank": 12,
+                                "word": "they"
+                            },
+                            {
+                                "count": 111,
+                                "rank": 13,
+                                "word": "my"
+                            },
+                            {
+                                "count": 99,
+                                "rank": 14,
+                                "word": "if"
+                            },
+                            {
+                                "count": 90,
+                                "rank": 15,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 87,
+                                "rank": 16,
+                                "word": "her"
+                            },
+                            {
+                                "count": 82,
+                                "rank": 17,
+                                "word": "in"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 18,
+                                "word": "oh"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 19,
+                                "word": "his"
+                            },
+                            {
+                                "count": 77,
+                                "rank": 20,
+                                "word": "what"
+                            },
+                            {
+                                "count": 75,
+                                "rank": 21,
+                                "word": "when"
+                            },
+                            {
+                                "count": 74,
+                                "rank": 22,
+                                "word": "how"
+                            },
+                            {
+                                "count": 65,
+                                "rank": 23,
+                                "word": "there"
+                            },
+                            {
+                                "count": 62,
+                                "rank": 24,
+                                "word": "this"
+                            },
+                            {
+                                "count": 60,
+                                "rank": 25,
+                                "word": "we"
+                            },
+                            {
+                                "count": 56,
+                                "rank": 26,
+                                "word": "yes"
+                            },
+                            {
+                                "count": 55,
+                                "rank": 27,
+                                "word": "as"
+                            },
+                            {
+                                "count": 53,
+                                "rank": 28,
+                                "word": "to"
+                            },
+                            {
+                                "count": 52,
+                                "rank": 29,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 50,
+                                "rank": 30,
+                                "word": "no"
+                            }
+                        ]
+                    },
+                    "word_frequency": {
+                        "execution_time_ms": 69.276,
+                        "results": [
+                            {
+                                "count": 783,
+                                "rank": 1,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 634,
+                                "rank": 2,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 525,
+                                "rank": 3,
+                                "word": "could"
+                            },
+                            {
+                                "count": 470,
+                                "rank": 4,
+                                "word": "would"
+                            },
+                            {
+                                "count": 419,
+                                "rank": 5,
+                                "word": "darcy"
+                            },
+                            {
+                                "count": 403,
+                                "rank": 6,
+                                "word": "said"
+                            },
+                            {
+                                "count": 343,
+                                "rank": 7,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 330,
+                                "rank": 8,
+                                "word": "much"
+                            },
+                            {
+                                "count": 327,
+                                "rank": 9,
+                                "word": "bennet"
+                            },
+                            {
+                                "count": 319,
+                                "rank": 10,
+                                "word": "must"
+                            },
+                            {
+                                "count": 308,
+                                "rank": 11,
+                                "word": "bingley"
+                            },
+                            {
+                                "count": 295,
+                                "rank": 12,
+                                "word": "jane"
+                            },
+                            {
+                                "count": 284,
+                                "rank": 13,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 273,
+                                "rank": 14,
+                                "word": "one"
+                            },
+                            {
+                                "count": 240,
+                                "rank": 15,
+                                "word": "know"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 16,
+                                "word": "well"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 17,
+                                "word": "though"
+                            },
+                            {
+                                "count": 224,
+                                "rank": 18,
+                                "word": "never"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 19,
+                                "word": "soon"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 20,
+                                "word": "sister"
+                            },
+                            {
+                                "count": 211,
+                                "rank": 21,
+                                "word": "think"
+                            },
+                            {
+                                "count": 208,
+                                "rank": 22,
+                                "word": "may"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 23,
+                                "word": "good"
+                            },
+                            {
+                                "count": 199,
+                                "rank": 24,
+                                "word": "might"
+                            },
+                            {
+                                "count": 197,
+                                "rank": 25,
+                                "word": "time"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 26,
+                                "word": "wickham"
+                            },
+                            {
+                                "count": 191,
+                                "rank": 27,
+                                "word": "lady"
+                            },
+                            {
+                                "count": 189,
+                                "rank": 28,
+                                "word": "little"
+                            },
+                            {
+                                "count": 182,
+                                "rank": 29,
+                                "word": "every"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 30,
+                                "word": "without"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 31,
+                                "word": "collins"
+                            },
+                            {
+                                "count": 177,
+                                "rank": 32,
+                                "word": "nothing"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 33,
+                                "word": "lydia"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 34,
+                                "word": "make"
+                            },
+                            {
+                                "count": 165,
+                                "rank": 35,
+                                "word": "shall"
+                            },
+                            {
+                                "count": 160,
+                                "rank": 36,
+                                "word": "dear"
+                            },
+                            {
+                                "count": 159,
+                                "rank": 37,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 158,
+                                "rank": 38,
+                                "word": "say"
+                            },
+                            {
+                                "count": 153,
+                                "rank": 39,
+                                "word": "see"
+                            },
+                            {
+                                "count": 152,
+                                "rank": 40,
+                                "word": "family"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 41,
+                                "word": "room"
+                            },
+                            {
+                                "count": 150,
+                                "rank": 42,
+                                "word": "man"
+                            },
+                            {
+                                "count": 147,
+                                "rank": 43,
+                                "word": "first"
+                            },
+                            {
+                                "count": 145,
+                                "rank": 44,
+                                "word": "day"
+                            },
+                            {
+                                "count": 142,
+                                "rank": 45,
+                                "word": "great"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 46,
+                                "word": "mother"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 47,
+                                "word": "two"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 48,
+                                "word": "however"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 49,
+                                "word": "father"
+                            },
+                            {
+                                "count": 133,
+                                "rank": 50,
+                                "word": "ever"
+                            }
+                        ]
+                    }
+                },
+                "analyses_requested": [
+                    "word_frequency",
+                    "sentence_start_frequency"
+                ],
+                "file_size_bytes": 737396,
+                "filename": "PrideAndPrejudice.txt",
+                "status": "success",
+                "timestamp": "2026-12-23T14:56:29.582657+00:00",
+                "total_execution_time_ms": 534.169
+            }
+        },
+        {
+            "test_number": 5,
+            "requested_analyses": [
+                "word_frequency",
+                "sentence_length_statistics"
+            ],
+            "http_status": 200,
+            "client_response_time_ms": 921.296,
+            "checks": {
+                "http_status": true,
+                "response_status": true,
+                "correct_filename": true,
+                "correct_file_size": true,
+                "correct_analyses": true,
+                "correct_requested_analyses": true
+            },
+            "passed": true,
+            "response": {
+                "analyses": {
+                    "sentence_length_statistics": {
+                        "execution_time_ms": 433.59,
+                        "results": {
+                            "mean": 20.75245901639344,
+                            "median": 16.0,
+                            "sentence_count": 6100,
+                            "standard_deviation": 16.56844825443215,
+                            "total_words": 126590
+                        }
+                    },
+                    "word_frequency": {
+                        "execution_time_ms": 69.302,
+                        "results": [
+                            {
+                                "count": 783,
+                                "rank": 1,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 634,
+                                "rank": 2,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 525,
+                                "rank": 3,
+                                "word": "could"
+                            },
+                            {
+                                "count": 470,
+                                "rank": 4,
+                                "word": "would"
+                            },
+                            {
+                                "count": 419,
+                                "rank": 5,
+                                "word": "darcy"
+                            },
+                            {
+                                "count": 403,
+                                "rank": 6,
+                                "word": "said"
+                            },
+                            {
+                                "count": 343,
+                                "rank": 7,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 330,
+                                "rank": 8,
+                                "word": "much"
+                            },
+                            {
+                                "count": 327,
+                                "rank": 9,
+                                "word": "bennet"
+                            },
+                            {
+                                "count": 319,
+                                "rank": 10,
+                                "word": "must"
+                            },
+                            {
+                                "count": 308,
+                                "rank": 11,
+                                "word": "bingley"
+                            },
+                            {
+                                "count": 295,
+                                "rank": 12,
+                                "word": "jane"
+                            },
+                            {
+                                "count": 284,
+                                "rank": 13,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 273,
+                                "rank": 14,
+                                "word": "one"
+                            },
+                            {
+                                "count": 240,
+                                "rank": 15,
+                                "word": "know"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 16,
+                                "word": "well"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 17,
+                                "word": "though"
+                            },
+                            {
+                                "count": 224,
+                                "rank": 18,
+                                "word": "never"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 19,
+                                "word": "soon"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 20,
+                                "word": "sister"
+                            },
+                            {
+                                "count": 211,
+                                "rank": 21,
+                                "word": "think"
+                            },
+                            {
+                                "count": 208,
+                                "rank": 22,
+                                "word": "may"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 23,
+                                "word": "good"
+                            },
+                            {
+                                "count": 199,
+                                "rank": 24,
+                                "word": "might"
+                            },
+                            {
+                                "count": 197,
+                                "rank": 25,
+                                "word": "time"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 26,
+                                "word": "wickham"
+                            },
+                            {
+                                "count": 191,
+                                "rank": 27,
+                                "word": "lady"
+                            },
+                            {
+                                "count": 189,
+                                "rank": 28,
+                                "word": "little"
+                            },
+                            {
+                                "count": 182,
+                                "rank": 29,
+                                "word": "every"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 30,
+                                "word": "without"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 31,
+                                "word": "collins"
+                            },
+                            {
+                                "count": 177,
+                                "rank": 32,
+                                "word": "nothing"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 33,
+                                "word": "lydia"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 34,
+                                "word": "make"
+                            },
+                            {
+                                "count": 165,
+                                "rank": 35,
+                                "word": "shall"
+                            },
+                            {
+                                "count": 160,
+                                "rank": 36,
+                                "word": "dear"
+                            },
+                            {
+                                "count": 159,
+                                "rank": 37,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 158,
+                                "rank": 38,
+                                "word": "say"
+                            },
+                            {
+                                "count": 153,
+                                "rank": 39,
+                                "word": "see"
+                            },
+                            {
+                                "count": 152,
+                                "rank": 40,
+                                "word": "family"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 41,
+                                "word": "room"
+                            },
+                            {
+                                "count": 150,
+                                "rank": 42,
+                                "word": "man"
+                            },
+                            {
+                                "count": 147,
+                                "rank": 43,
+                                "word": "first"
+                            },
+                            {
+                                "count": 145,
+                                "rank": 44,
+                                "word": "day"
+                            },
+                            {
+                                "count": 142,
+                                "rank": 45,
+                                "word": "great"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 46,
+                                "word": "mother"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 47,
+                                "word": "two"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 48,
+                                "word": "however"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 49,
+                                "word": "father"
+                            },
+                            {
+                                "count": 133,
+                                "rank": 50,
+                                "word": "ever"
+                            }
+                        ]
+                    }
+                },
+                "analyses_requested": [
+                    "word_frequency",
+                    "sentence_length_statistics"
+                ],
+                "file_size_bytes": 737396,
+                "filename": "PrideAndPrejudice.txt",
+                "status": "success",
+                "timestamp": "2026-12-23T14:56:30.500956+00:00",
+                "total_execution_time_ms": 509.045
+            }
+        },
+        {
+            "test_number": 6,
+            "requested_analyses": [
+                "sentence_start_frequency",
+                "sentence_length_statistics"
+            ],
+            "http_status": 200,
+            "client_response_time_ms": 1328.066,
+            "checks": {
+                "http_status": true,
+                "response_status": true,
+                "correct_filename": true,
+                "correct_file_size": true,
+                "correct_analyses": true,
+                "correct_requested_analyses": true
+            },
+            "passed": true,
+            "response": {
+                "analyses": {
+                    "sentence_length_statistics": {
+                        "execution_time_ms": 455.135,
+                        "results": {
+                            "mean": 20.75245901639344,
+                            "median": 16.0,
+                            "sentence_count": 6100,
+                            "standard_deviation": 16.56844825443215,
+                            "total_words": 126590
+                        }
+                    },
+                    "sentence_start_frequency": {
+                        "execution_time_ms": 425.594,
+                        "results": [
+                            {
+                                "count": 603,
+                                "rank": 1,
+                                "word": "i"
+                            },
+                            {
+                                "count": 321,
+                                "rank": 2,
+                                "word": "she"
+                            },
+                            {
+                                "count": 302,
+                                "rank": 3,
+                                "word": "but"
+                            },
+                            {
+                                "count": 270,
+                                "rank": 4,
+                                "word": "the"
+                            },
+                            {
+                                "count": 246,
+                                "rank": 5,
+                                "word": "it"
+                            },
+                            {
+                                "count": 236,
+                                "rank": 6,
+                                "word": "he"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 7,
+                                "word": "you"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 8,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 164,
+                                "rank": 9,
+                                "word": "and"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 10,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 139,
+                                "rank": 11,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 123,
+                                "rank": 12,
+                                "word": "they"
+                            },
+                            {
+                                "count": 111,
+                                "rank": 13,
+                                "word": "my"
+                            },
+                            {
+                                "count": 99,
+                                "rank": 14,
+                                "word": "if"
+                            },
+                            {
+                                "count": 90,
+                                "rank": 15,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 87,
+                                "rank": 16,
+                                "word": "her"
+                            },
+                            {
+                                "count": 82,
+                                "rank": 17,
+                                "word": "in"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 18,
+                                "word": "oh"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 19,
+                                "word": "his"
+                            },
+                            {
+                                "count": 77,
+                                "rank": 20,
+                                "word": "what"
+                            },
+                            {
+                                "count": 75,
+                                "rank": 21,
+                                "word": "when"
+                            },
+                            {
+                                "count": 74,
+                                "rank": 22,
+                                "word": "how"
+                            },
+                            {
+                                "count": 65,
+                                "rank": 23,
+                                "word": "there"
+                            },
+                            {
+                                "count": 62,
+                                "rank": 24,
+                                "word": "this"
+                            },
+                            {
+                                "count": 60,
+                                "rank": 25,
+                                "word": "we"
+                            },
+                            {
+                                "count": 56,
+                                "rank": 26,
+                                "word": "yes"
+                            },
+                            {
+                                "count": 55,
+                                "rank": 27,
+                                "word": "as"
+                            },
+                            {
+                                "count": 53,
+                                "rank": 28,
+                                "word": "to"
+                            },
+                            {
+                                "count": 52,
+                                "rank": 29,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 50,
+                                "rank": 30,
+                                "word": "no"
+                            }
+                        ]
+                    }
+                },
+                "analyses_requested": [
+                    "sentence_start_frequency",
+                    "sentence_length_statistics"
+                ],
+                "file_size_bytes": 737396,
+                "filename": "PrideAndPrejudice.txt",
+                "status": "success",
+                "timestamp": "2026-12-23T14:56:31.845729+00:00",
+                "total_execution_time_ms": 887.492
+            }
+        },
+        {
+            "test_number": 7,
+            "requested_analyses": [
+                "word_frequency",
+                "sentence_start_frequency",
+                "sentence_length_statistics"
+            ],
+            "http_status": 200,
+            "client_response_time_ms": 1433.602,
+            "checks": {
+                "http_status": true,
+                "response_status": true,
+                "correct_filename": true,
+                "correct_file_size": true,
+                "correct_analyses": true,
+                "correct_requested_analyses": true
+            },
+            "passed": true,
+            "response": {
+                "analyses": {
+                    "sentence_length_statistics": {
+                        "execution_time_ms": 524.336,
+                        "results": {
+                            "mean": 20.75245901639344,
+                            "median": 16.0,
+                            "sentence_count": 6100,
+                            "standard_deviation": 16.56844825443215,
+                            "total_words": 126590
+                        }
+                    },
+                    "sentence_start_frequency": {
+                        "execution_time_ms": 424.522,
+                        "results": [
+                            {
+                                "count": 603,
+                                "rank": 1,
+                                "word": "i"
+                            },
+                            {
+                                "count": 321,
+                                "rank": 2,
+                                "word": "she"
+                            },
+                            {
+                                "count": 302,
+                                "rank": 3,
+                                "word": "but"
+                            },
+                            {
+                                "count": 270,
+                                "rank": 4,
+                                "word": "the"
+                            },
+                            {
+                                "count": 246,
+                                "rank": 5,
+                                "word": "it"
+                            },
+                            {
+                                "count": 236,
+                                "rank": 6,
+                                "word": "he"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 7,
+                                "word": "you"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 8,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 164,
+                                "rank": 9,
+                                "word": "and"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 10,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 139,
+                                "rank": 11,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 123,
+                                "rank": 12,
+                                "word": "they"
+                            },
+                            {
+                                "count": 111,
+                                "rank": 13,
+                                "word": "my"
+                            },
+                            {
+                                "count": 99,
+                                "rank": 14,
+                                "word": "if"
+                            },
+                            {
+                                "count": 90,
+                                "rank": 15,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 87,
+                                "rank": 16,
+                                "word": "her"
+                            },
+                            {
+                                "count": 82,
+                                "rank": 17,
+                                "word": "in"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 18,
+                                "word": "oh"
+                            },
+                            {
+                                "count": 80,
+                                "rank": 19,
+                                "word": "his"
+                            },
+                            {
+                                "count": 77,
+                                "rank": 20,
+                                "word": "what"
+                            },
+                            {
+                                "count": 75,
+                                "rank": 21,
+                                "word": "when"
+                            },
+                            {
+                                "count": 74,
+                                "rank": 22,
+                                "word": "how"
+                            },
+                            {
+                                "count": 65,
+                                "rank": 23,
+                                "word": "there"
+                            },
+                            {
+                                "count": 62,
+                                "rank": 24,
+                                "word": "this"
+                            },
+                            {
+                                "count": 60,
+                                "rank": 25,
+                                "word": "we"
+                            },
+                            {
+                                "count": 56,
+                                "rank": 26,
+                                "word": "yes"
+                            },
+                            {
+                                "count": 55,
+                                "rank": 27,
+                                "word": "as"
+                            },
+                            {
+                                "count": 53,
+                                "rank": 28,
+                                "word": "to"
+                            },
+                            {
+                                "count": 52,
+                                "rank": 29,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 50,
+                                "rank": 30,
+                                "word": "no"
+                            }
+                        ]
+                    },
+                    "word_frequency": {
+                        "execution_time_ms": 62.844,
+                        "results": [
+                            {
+                                "count": 783,
+                                "rank": 1,
+                                "word": "mr"
+                            },
+                            {
+                                "count": 634,
+                                "rank": 2,
+                                "word": "elizabeth"
+                            },
+                            {
+                                "count": 525,
+                                "rank": 3,
+                                "word": "could"
+                            },
+                            {
+                                "count": 470,
+                                "rank": 4,
+                                "word": "would"
+                            },
+                            {
+                                "count": 419,
+                                "rank": 5,
+                                "word": "darcy"
+                            },
+                            {
+                                "count": 403,
+                                "rank": 6,
+                                "word": "said"
+                            },
+                            {
+                                "count": 343,
+                                "rank": 7,
+                                "word": "mrs"
+                            },
+                            {
+                                "count": 330,
+                                "rank": 8,
+                                "word": "much"
+                            },
+                            {
+                                "count": 327,
+                                "rank": 9,
+                                "word": "bennet"
+                            },
+                            {
+                                "count": 319,
+                                "rank": 10,
+                                "word": "must"
+                            },
+                            {
+                                "count": 308,
+                                "rank": 11,
+                                "word": "bingley"
+                            },
+                            {
+                                "count": 295,
+                                "rank": 12,
+                                "word": "jane"
+                            },
+                            {
+                                "count": 284,
+                                "rank": 13,
+                                "word": "miss"
+                            },
+                            {
+                                "count": 273,
+                                "rank": 14,
+                                "word": "one"
+                            },
+                            {
+                                "count": 240,
+                                "rank": 15,
+                                "word": "know"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 16,
+                                "word": "well"
+                            },
+                            {
+                                "count": 226,
+                                "rank": 17,
+                                "word": "though"
+                            },
+                            {
+                                "count": 224,
+                                "rank": 18,
+                                "word": "never"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 19,
+                                "word": "soon"
+                            },
+                            {
+                                "count": 217,
+                                "rank": 20,
+                                "word": "sister"
+                            },
+                            {
+                                "count": 211,
+                                "rank": 21,
+                                "word": "think"
+                            },
+                            {
+                                "count": 208,
+                                "rank": 22,
+                                "word": "may"
+                            },
+                            {
+                                "count": 203,
+                                "rank": 23,
+                                "word": "good"
+                            },
+                            {
+                                "count": 199,
+                                "rank": 24,
+                                "word": "might"
+                            },
+                            {
+                                "count": 197,
+                                "rank": 25,
+                                "word": "time"
+                            },
+                            {
+                                "count": 194,
+                                "rank": 26,
+                                "word": "wickham"
+                            },
+                            {
+                                "count": 191,
+                                "rank": 27,
+                                "word": "lady"
+                            },
+                            {
+                                "count": 189,
+                                "rank": 28,
+                                "word": "little"
+                            },
+                            {
+                                "count": 182,
+                                "rank": 29,
+                                "word": "every"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 30,
+                                "word": "without"
+                            },
+                            {
+                                "count": 179,
+                                "rank": 31,
+                                "word": "collins"
+                            },
+                            {
+                                "count": 177,
+                                "rank": 32,
+                                "word": "nothing"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 33,
+                                "word": "lydia"
+                            },
+                            {
+                                "count": 171,
+                                "rank": 34,
+                                "word": "make"
+                            },
+                            {
+                                "count": 165,
+                                "rank": 35,
+                                "word": "shall"
+                            },
+                            {
+                                "count": 160,
+                                "rank": 36,
+                                "word": "dear"
+                            },
+                            {
+                                "count": 159,
+                                "rank": 37,
+                                "word": "illustration"
+                            },
+                            {
+                                "count": 158,
+                                "rank": 38,
+                                "word": "say"
+                            },
+                            {
+                                "count": 153,
+                                "rank": 39,
+                                "word": "see"
+                            },
+                            {
+                                "count": 152,
+                                "rank": 40,
+                                "word": "family"
+                            },
+                            {
+                                "count": 151,
+                                "rank": 41,
+                                "word": "room"
+                            },
+                            {
+                                "count": 150,
+                                "rank": 42,
+                                "word": "man"
+                            },
+                            {
+                                "count": 147,
+                                "rank": 43,
+                                "word": "first"
+                            },
+                            {
+                                "count": 145,
+                                "rank": 44,
+                                "word": "day"
+                            },
+                            {
+                                "count": 142,
+                                "rank": 45,
+                                "word": "great"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 46,
+                                "word": "mother"
+                            },
+                            {
+                                "count": 137,
+                                "rank": 47,
+                                "word": "two"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 48,
+                                "word": "however"
+                            },
+                            {
+                                "count": 135,
+                                "rank": 49,
+                                "word": "father"
+                            },
+                            {
+                                "count": 133,
+                                "rank": 50,
+                                "word": "ever"
+                            }
+                        ]
+                    }
+                },
+                "analyses_requested": [
+                    "word_frequency",
+                    "sentence_start_frequency",
+                    "sentence_length_statistics"
+                ],
+                "file_size_bytes": 737396,
+                "filename": "PrideAndPrejudice.txt",
+                "status": "success",
+                "timestamp": "2026-12-23T14:56:33.255991+00:00",
+                "total_execution_time_ms": 1020.199
+            }
+        }
+    ]
+}
