@@ -1,0 +1,144 @@
+{
+    "repetitions": 3,
+    "max_workers": 5,
+    "runs": [
+        {
+            "mode": "sequential",
+            "files": 3,
+            "successful": 3,
+            "failed": 0,
+            "time_seconds": 5.39,
+            "dataset": "3_files",
+            "repetition": 1
+        },
+        {
+            "mode": "parallel",
+            "files": 3,
+            "successful": 3,
+            "failed": 0,
+            "time_seconds": 3.178,
+            "dataset": "3_files",
+            "repetition": 1
+        },
+        {
+            "mode": "parallel",
+            "files": 3,
+            "successful": 3,
+            "failed": 0,
+            "time_seconds": 3.067,
+            "dataset": "3_files",
+            "repetition": 2
+        },
+        {
+            "mode": "sequential",
+            "files": 3,
+            "successful": 3,
+            "failed": 0,
+            "time_seconds": 5.729,
+            "dataset": "3_files",
+            "repetition": 2
+        },
+        {
+            "mode": "sequential",
+            "files": 3,
+            "successful": 3,
+            "failed": 0,
+            "time_seconds": 5.118,
+            "dataset": "3_files",
+            "repetition": 3
+        },
+        {
+            "mode": "parallel",
+            "files": 3,
+            "successful": 3,
+            "failed": 0,
+            "time_seconds": 2.986,
+            "dataset": "3_files",
+            "repetition": 3
+        },
+        {
+            "mode": "sequential",
+            "files": 14,
+            "successful": 14,
+            "failed": 0,
+            "time_seconds": 29.874,
+            "dataset": "14_files",
+            "repetition": 1
+        },
+        {
+            "mode": "parallel",
+            "files": 14,
+            "successful": 14,
+            "failed": 0,
+            "time_seconds": 11.874,
+            "dataset": "14_files",
+            "repetition": 1
+        },
+        {
+            "mode": "parallel",
+            "files": 14,
+            "successful": 14,
+            "failed": 0,
+            "time_seconds": 12.484,
+            "dataset": "14_files",
+            "repetition": 2
+        },
+        {
+            "mode": "sequential",
+            "files": 14,
+            "successful": 14,
+            "failed": 0,
+            "time_seconds": 28.863,
+            "dataset": "14_files",
+            "repetition": 2
+        },
+        {
+            "mode": "sequential",
+            "files": 14,
+            "successful": 14,
+            "failed": 0,
+            "time_seconds": 29.179,
+            "dataset": "14_files",
+            "repetition": 3
+        },
+        {
+            "mode": "parallel",
+            "files": 14,
+            "successful": 14,
+            "failed": 0,
+            "time_seconds": 11.256,
+            "dataset": "14_files",
+            "repetition": 3
+        }
+    ],
+    "summary": {
+        "3_files": {
+            "sequential": {
+                "mean_seconds": 5.412,
+                "median_seconds": 5.39,
+                "std_seconds": 0.306
+            },
+            "parallel": {
+                "mean_seconds": 3.077,
+                "median_seconds": 3.067,
+                "std_seconds": 0.096
+            },
+            "speedup": 1.759,
+            "time_reduction_percent": 43.14
+        },
+        "14_files": {
+            "sequential": {
+                "mean_seconds": 29.305,
+                "median_seconds": 29.179,
+                "std_seconds": 0.517
+            },
+            "parallel": {
+                "mean_seconds": 11.871,
+                "median_seconds": 11.874,
+                "std_seconds": 0.614
+            },
+            "speedup": 2.469,
+            "time_reduction_percent": 59.49
+        }
+    }
+}

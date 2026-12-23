@@ -11,6 +11,8 @@ sample_texts/
 # Downloaded pretrained tokenizer data
 nltk_data/
 
+docs/a3_scaling_logs.json
+
 # Generated diagnostic extracts
 docs/dialogue_corrections.txt
 docs/ulysses_longest_sentences.txt

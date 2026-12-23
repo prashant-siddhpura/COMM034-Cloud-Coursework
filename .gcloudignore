@@ -24,3 +24,4 @@ diagnose_*.py
 inspect_*.py
 compare_*.py
 *_demo.py
+webapp/

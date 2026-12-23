@@ -65,3 +65,27 @@ Original model attribution is available in `docs/punkt_model_attribution.txt`.
 - All ten invalid request tests passed.
 - Local automated validation: 59/59 passed.
 - Cloud automated validation: 59/59 passed.
+
+
+## A3 - Scalable Flask Web Application
+
+- Flask frontend deployed on Google Cloud Run.
+- Supports up to 14 text files per submission.
+- Supports all three analytical functions.
+- Parallel processing using ThreadPoolExecutor with five workers.
+- Sequential mode for performance comparison.
+- Dedicated service account for authenticated API communication.
+- Backend scales from zero to five instances.
+
+### Performance Results
+
+| Files | Sequential Mean | Parallel Mean | Speedup |
+|---|---:|---:|---:|
+| 3 | 5.412s | 3.077s | 1.76x |
+| 14 | 29.305s | 11.871s | 2.47x |
+
+Cloud logging confirmed five distinct backend instances
+and five overlapping HTTP requests.
+
+The 14-file benchmark achieved a 59.49% reduction
+in processing time using parallel execution.
